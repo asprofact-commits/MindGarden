@@ -1,0 +1,45 @@
+# Ο Κήπος του Μυαλού (Brain Garden)
+
+> Ο Κήπος του Μυαλού («Brain Garden») is a free browser game in Greek and English for children aged 6–8, with parent guides in both languages. A child brings a magic garden back to life by working through eight short "worlds" (life skills), plus a philosophy world and a feelings world, for 10–15 minutes a day. No account, no ads, no cookies; nothing is stored until a parent sets a passphrase, and then progress is stored only on the device, encrypted, and never sent anywhere. It is a game: it does not replace school, parents or professional advice.
+
+Key facts:
+- Audience: children aged 6–8, played with a grown-up who looks after them. Language: Greek (primary) and English.
+- Cost: free. No in-app purchases, no ads, no account, no cookies, no analytics. Fonts are self-hosted.
+- First visit: the child meets Pip, picks a garden and a nickname and plays a first story with no sign-up. Nothing is written to the device in this demo. A parent saves the garden after a times-table question by setting a passphrase.
+- Privacy and data: progress lives only in the browser's local storage, always encrypted (AES-256-GCM; key derived from the parent passphrase with Argon2id, 64 MiB, 3 passes). The game makes no network requests to save or read progress. Parents can download an encrypted .bgbackup file, restore it (with a preview, replace not merge, and undo), lock the garden, change the passphrase, or erase all app data after typing DELETE ALL MY DATA and confirming twice. There is no passphrase recovery by design. No third-party security audit or certification has been done.
+- Learning path in every world: Discover (a short story and one question), Practise (2 of 4 game quests), Apply (new situations), Big challenge (5 questions; the child first says how sure they are; 4 correct = mastered), spaced review after 1, 3, 7, 14 and 30 days, and a "Real world" family activity away from the screen. Wrong answers are explained, with a hint and another try; after a missed Big challenge the game gives more support.
+- Healthy design: one recommended mission at a time, worlds unlock gradually (two open at the start), up to three activities a day, a "Done for today" button, a break suggestion after 15 minutes, no streaks, stickers in a fixed order (no random rewards).
+- Grown-ups corner (behind a times-table question): for each world, activity completed, understanding (Big challenge) and retention (review passed days later); suggestions for the week; minutes per day; local-only usage numbers that never leave the device.
+- Skills and evidence ratings for the techniques: metacognition (strong), cognitive bias and adverts (small effect), geography and the world (early), sleep and activity habits / epigenetics (strong for the habits), procrastination and getting started (moderate), decision-making (early), memory and learning / neuroplasticity (strong), financial literacy (moderate).
+- Adventures: eight missions in each of the ten worlds (80 in all) in two chapters, opened one after another from easiest to hardest. Chapter two (added 25 December 2026) adds a "Help Pip" step, where Pip says something mistaken and the child gives him advice, a lemonade stand (weather, costs, income, profit) and scales for weighing a choice. Each has Discover, Practise, Apply, a Big challenge of 5 challenges, spaced review (1, 3, 7, 14, 30 days) and a "Real life" family activity with two conversation questions. New game types: memory cards, remember-the-order (with optional notes), spot the difference, hidden clues and mistakes, a world map, patterns, logic puzzles, mazes (including walking a route from memory), decision trees with several acceptable paths, build-a-plan, predict-then-see, confidence prediction, a shop on a budget, three jars and a savings goal. No timers. Each adventure plants a flower that grows at every step; butterflies mark family activities and bees mark remembering an adventure 3+ days later. Replays earn a few seeds but never count as new completions; the limit of three recommended activities a day stays. The grown-ups corner has a per-world adventures table (available, started, completed; understanding; retention; next step; home activity), with participation only for the Wisdom and Feelings worlds.
+- 6-month plan for parents: 26 weeks, each with one goal, two missions, a wisdom-and-feelings day, a family activity, a question to talk about and a tip. The current week is the first unfinished one, so missed days cost nothing. A calendar file (.ics) made on the device gives automatic reminders without a server.
+- Messages for parents: 24 fixed milestone texts with nothing about the child in them. The game prepares them; the parent sends them with one tap (WhatsApp, Viber, SMS, email, copy or QR code). Nothing is sent automatically.
+- Reading voice: every text can be heard, and the word being read turns bold. Greek uses recorded, computer-made (synthetic) speech served by this site, so it works on devices without a Greek voice; English uses the voices installed on the device. Parents can choose the device voice, set the speed and test it. Online browser voices are off by default; if a parent turns them on, the text being read is sent to the browser vendor and the child's name is left out. All text is always on screen, so the game works without sound.
+- Two more worlds (open from the start): the Garden of Wisdom, with Glafki the owl (6 philosophy-for-children missions, two big questions each, e.g. "Is everything fair also equal?"; any idea is accepted, the child is asked for a reason, hears another view and may change their mind; opinions are never scored) and the Valley of Feelings, with Leo the chameleon (9 social and emotional learning missions: recognising feelings, empathy, self-awareness, confidence, courage, fear and failure, resilience, self-control, anger). Each mission: Discover and understand, Explore and practise, Think and challenge, a review days later and a family activity. Feelings the child picks are not stored; the grown-ups corner shows steps played and counts of reasoning or calming practice as observations, never scores or diagnoses. Evidence: social and emotional learning programmes (Durlak et al. 2011; Cipriano et al. 2023) and Philosophy for Children, whose evidence is mixed (positive EEF 2015 trial, no attainment effect in the 2021 EEF trial).
+- Evidence base: 65 published sources, including the EEF Teaching and Learning Toolkit, meta-analyses in Metacognition and Learning (2025), Nature Human Behaviour (2025), Psychological Science in the Public Interest (2013), Psychological Bulletin (2023) and the Journal of Financial Economics (2022), plus guidance from the American Academy of Sleep Medicine, the WHO, UNICEF, the APA and Harvard's Center on the Developing Child.
+- Limits: it is a game; not a therapy, test or replacement for school, parents or professional advice; the game itself has not been evaluated in a study or in organised testing with children — it applies techniques that have been studied.
+- Greek cultural framing: «Γνῶθι σαυτόν» (metacognition), the Socratic question, Aristotle's «ἐξ ἔθους» (habit), οικονομία (household management), «Μηδὲν ἄγαν» (moderation).
+
+## Start here
+- [Ο Κήπος του Μυαλού (Ελληνικά)](https://mindgarden.asprofact.workers.dev/): τι είναι, πώς παίζεται, δοκιμαστική αποστολή, μέθοδος, ασφάλεια.
+- [Brain Garden (English)](https://mindgarden.asprofact.workers.dev/en/): what it is, how it works, a sample mission, method, safety.
+
+## Parent guides
+- [Οδηγός για γονείς (Ελληνικά)](https://mindgarden.asprofact.workers.dev/odigos/): πώς χρησιμοποιείται, τα οφέλη, τι λέει η έρευνα για κάθε δεξιότητα, συχνές ερωτήσεις και 65 επιστημονικές πηγές.
+- [Parent guide (English)](https://mindgarden.asprofact.workers.dev/en/guide/): how to use it, benefits, the research behind each skill, FAQ and 65 scientific sources.
+
+## Plan and messages for parents
+- [Πλάνο 6 μηνών (Ελληνικά)](https://mindgarden.asprofact.workers.dev/plano/) · [6-month plan (English)](https://mindgarden.asprofact.workers.dev/en/plan/)
+- [Μηνύματα για γονείς (Ελληνικά)](https://mindgarden.asprofact.workers.dev/minimata/) · [Messages for parents (English)](https://mindgarden.asprofact.workers.dev/en/messages/)
+
+## Privacy and terms
+- [Πολιτική απορρήτου](https://mindgarden.asprofact.workers.dev/aporrito/) · [Privacy policy](https://mindgarden.asprofact.workers.dev/en/privacy/)
+- [Όροι χρήσης](https://mindgarden.asprofact.workers.dev/oroi/) · [Terms of use](https://mindgarden.asprofact.workers.dev/en/terms/)
+
+## Game
+- [Ο Κήπος του Μυαλού – Παιχνίδι (Ελληνικά)](https://mindgarden.asprofact.workers.dev/paixnidi/)
+- [Brain Garden – Game (English)](https://mindgarden.asprofact.workers.dev/en/game/)
+
+## Optional
+- [Full text of both guides](https://mindgarden.asprofact.workers.dev/llms-full.txt)
+- [Sitemap](https://mindgarden.asprofact.workers.dev/sitemap.xml)

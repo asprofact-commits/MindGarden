@@ -1,0 +1,28 @@
+{
+  "name": "Ο Κήπος του Μυαλού · Brain Garden",
+  "short_name": "Κήπος Μυαλού",
+  "description": "Δωρεάν εκπαιδευτικό παιχνίδι για παιδιά 6–8 ετών.",
+  "lang": "el",
+  "start_url": "/paixnidi/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#79cdfd",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

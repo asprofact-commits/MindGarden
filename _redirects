@@ -1,0 +1,22 @@
+# Cloudflare redirects (v2: landing at /, guides moved to /odigos/ and /en/guide/)
+/el            /             301
+/el/           /             301
+/el/*          /:splat       301
+/game          /paixnidi/    301
+/play          /paixnidi/    301
+/paixnidi      /paixnidi/    301
+/odigos        /odigos/      301
+/guide         /odigos/      301
+/goneis        /odigos/      301
+/en/guide      /en/guide/    301
+/en/parents    /en/guide/    301
+/en/play       /en/game/     301
+/plano         /plano/       301
+/plan          /plano/       301
+/minimata      /minimata/    301
+/aporrito      /aporrito/    301
+/oroi          /oroi/        301
+/en/plan       /en/plan/     301
+/en/messages   /en/messages/ 301
+/en/privacy    /en/privacy/  301
+/en/terms      /en/terms/    301
